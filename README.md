@@ -2,6 +2,10 @@
 
 The repository provides a simple test environment for ROS2 parameter management using Docker. **It highlights the issue of getting an exception when using `RewrittenYaml` on empty vectors in parameter files.**
 
+## Learn from this project
+
+[docs/LEARNING.md](docs/LEARNING.md): flashcards on how ROS 2 parameters are typed, why an empty YAML list has no type, and how launch rewrites parameter files. The proposed fix is in [WHY.md](WHY.md).
+
 ## Project Structure
 
 ```
